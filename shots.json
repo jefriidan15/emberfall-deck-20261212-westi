@@ -1,0 +1,18 @@
+[
+ {
+  "name": "1-combat.jpg",
+  "query": "?demo=combat&seed=7"
+ },
+ {
+  "name": "2-map.jpg",
+  "query": "?demo=map&seed=7"
+ },
+ {
+  "name": "3-reward.jpg",
+  "query": "?demo=reward&seed=7"
+ },
+ {
+  "name": "4-boss.jpg",
+  "query": "?demo=boss&seed=7"
+ }
+]
